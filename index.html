@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Healthy Habits Survey</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen">
+  <main class="max-w-4xl mx-auto p-6">
+    <header class="mb-6">
+      <h1 class="text-3xl font-bold text-blue-700 mb-2">Healthy Habits Survey for Teenagers</h1>
+      <p class="text-gray-700">An English questionnaire designed to understand healthy habits among students and how we can improve them.</p>
+    </header>
+
+    <section class="bg-white rounded-xl shadow p-6 border border-gray-200">
+      <h2 class="text-2xl font-semibold text-gray-800 mb-4">SESSION1: Creating the Survey (50-55 min)</h2>
+      <p class="text-sm text-gray-600 mb-6">In this form you will answer  questions about healthy habits. Use the same question structures: Do you...? How often...? How many...?</p>
+
+      <form id="survey" autocomplete="off" class="space-y-6" aria-label="Healthy Habits Survey">
+        <!-- Q1 -->
+        <fieldset class="border border-gray-200 rounded-md p-4">
+          <legend class="text-gray-700 font-semibold">1. Do you eat breakfast on most weekdays?</legend>
+          <div class="flex items-center space-x-4">
+            <label class="inline-flex items-center">
+              <input type="radio" name="q1" value="Yes" required class="h-4 w-4 text-blue-600 border-gray-300"/>
+              <span class="ml-2 text-gray-700">Yes</span>
+            </label>
+            <label class="inline-flex items-center">
+              <input type="radio" name="q1" value="No" class="h-4 w-4 text-blue-600 border-gray-300"/>
+              <span class="ml-2 text-gray-700">No</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Q2 -->
+        <fieldset class="border border-gray-200 rounded-md p-4">
+          <legend class="text-gray-700 font-semibold">2. How many servings of fruit do you usually eat daily?</legend>
+          <select name="q2" required class="w-full mt-2 p-2 border border-gray-300 rounded-md bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <option value="" disabled selected>Select an option</option>
+            <option value="0">0 servings</option>
+            <option value="1">1 serving</option>
+            <option value="2">2 servings</option>
+            <option value="3">3 servings</option>
+            <option value="4+">4+ servings</option>
+          </select>
+        </fieldset>
+
+        <!-- Q3 -->
+        <fieldset class="border border-gray-200 rounded-md p-4">
+          <legend class="text-gray-700 font-semibold">3. Do you take breaks to stretch or move while studying?</legend>
+          <div class="flex items-center space-x-4">
+            <label class="inline-flex items-center">
+              <input type="radio" name="q3" value="Yes" required class="h-4 w-4 text-blue-600 border-gray-300"/>
+              <span class="ml-2 text-gray-700">Yes</span>
+            </label>
+            <label class="inline-flex items-center">
+              <input type="radio" name="q3" value="No" class="h-4 w-4 text-blue-600 border-gray-300"/>
+              <span class="ml-2 text-gray-700">No</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Q4 -->
+        <fieldset class="border border-gray-200 rounded-md p-4">
+          <legend class="text-gray-700 font-semibold">4. How many hours of screen time do you have after school?</legend>
+          <select name="q4" required class="w-full mt-2 p-2 border border-gray-300 rounded-md bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <option value="" disabled selected>Select an option</option>
+            <option value="0-1">0-1 hours</option>
+            <option value="2-3">2-3 hours</option>
+            <option value="4-5">4-5 hours</option>
+            <option value="6+">6+ hours</option>
+          </select>
+        </fieldset>
+
+        <!-- Q5 -->
+        <fieldset class="border border-gray-200 rounded-md p-4">
+          <legend class="text-gray-700 font-semibold">5. Which of the following best describes your mental well-being during a typical week?</legend>
+          <select name="q5" required class="w-full mt-2 p-2 border border-gray-300 rounded-md bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <option value="" disabled selected>Select an option</option>
+            <option value="Very good">Very good</option>
+            <option value="Good">Good</option>
+            <option value="Okay">Okay</option>
+            <option value="Poor">Poor</option>
+          </select>
+        </fieldset>
+
+        <!-- Q6 -->
+        <fieldset class="border border-gray-200 rounded-md p-4">
+          <legend class="text-gray-700 font-semibold">6. How often do you eat snacks high in sugar?</legend>
+          <select name="q6" required class="w-full mt-2 p-2 border border-gray-300 rounded-md bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <option value="" disabled selected>Select an option</option>
+            <option value="Never">Never</option>
+            <option value="Rarely">Rarely</option>
+            <option value="Sometimes">Sometimes</option>
+            <option value="Often">Often</option>
+            <option value="Always">Always</option>
+          </select>
+        </fieldset>
+
+        <!-- Q7 -->
+        <fieldset class="border border-gray-200 rounded-md p-4">
+          <legend class="text-gray-700 font-semibold">7. On average, how many minutes of physical activity do you get per day?</legend>
+          <input type="number" name="q7" min="0" max="1440" required class="w-full mt-2 p-2 border border-gray-300 rounded-md bg-white focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Minutes per day">
+        </fieldset>
+
+        <!-- Q8 -->
+        <fieldset class="border border-gray-200 rounded-md p-4">
+          <legend class="text-gray-700 font-semibold">8. What time do you usually finish homework on weekdays?</legend>
+          <input type="time" name="q8" required class="w-full mt-2 p-2 border border-gray-300 rounded-md bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+        </fieldset>
+
+        <!-- Q9 -->
+        <fieldset class="border border-gray-200 rounded-md p-4">
+          <legend class="text-gray-700 font-semibold">9. Do you wear protective gear when engaging in sports (e.g., helmet, pads)?</legend>
+          <div class="flex items-center space-x-4">
+            <label class="inline-flex items-center">
+              <input type="radio" name="q9" value="Yes" required class="h-4 w-4 text-blue-600 border-gray-300"/>
+              <span class="ml-2 text-gray-700">Yes</span>
+            </label>
+            <label class="inline-flex items-center">
+              <input type="radio" name="q9" value="No" class="h-4 w-4 text-blue-600 border-gray-300"/>
+              <span class="ml-2 text-gray-700">No</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Q10 -->
+        <fieldset class="border border-gray-200 rounded-md p-4">
+          <legend class="text-gray-700 font-semibold">10. Do you discuss health topics with teachers or school counselors?</legend>
+          <select name="q10" required class="w-full mt-2 p-2 border border-gray-300 rounded-md bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <option value="" disabled selected>Select an option</option>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+            <option value="Sometimes">Sometimes</option>
+          </select>
+        </fieldset>
+
+        <div class="flex items-center justify-between pt-2 border-t border-gray-200 mt-2">
+          <button type="submit" class="px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500">Submit Survey</button>
+          <span class="text-sm text-gray-600">10 questions</span>
+        </div>
+      </form>
+    </section>
+
+    <section id="results" class="mt-8 hidden bg-white rounded-xl shadow p-6 border border-gray-200">
+      <h3 class="text-xl font-semibold text-gray-800 mb-4">Survey Summary</h3>
+      <div id="resultsContent" class="text-gray-700 leading-relaxed"></div>
+      <button id="restart" class="mt-4 px-4 py-2 bg-green-600 text-white rounded-md hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-green-500">Take Survey Again</button>
+    </section>
+  </main>
+
+  <script>
+    // Form submission
+    const form = document.getElementById('survey');
+    const resultsSection = document.getElementById('results');
+    const resultsContent = document.getElementById('resultsContent');
+    const restartBtn = document.getElementById('restart');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const data = new FormData(form);
+      const q1 = data.get('q1');
+      const q2 = data.get('q2');
+      const q3 = data.get('q3');
+      const q4 = data.get('q4');
+      const q5 = data.get('q5');
+      const q6 = data.get('q6');
+      const q7 = data.get('q7');
+      const q8 = data.get('q8');
+      const q9 = data.get('q9');
+      const q10 = data.get('q10');
+
+      // Build a friendly results summary
+      resultsContent.innerHTML = `
+        <p><strong>Question 1:</strong> Do you eat breakfast on most weekdays? - ${escapeHtml(q1)}</p>
+        <p><strong>Question 2:</strong> How many servings of fruit do you usually eat daily? - ${escapeHtml(q2)}</p>
+        <p><strong>Question 3:</strong> Do you take breaks to stretch or move while studying? - ${escapeHtml(q3)}</p>
+        <p><strong>Question 4:</strong> How many hours of screen time after school? - ${escapeHtml(q4)}</p>
+        <p><strong>Question 5:</strong> Mental well-being during a typical week: - ${escapeHtml(q5)}</p>
+        <p><strong>Question 6:</strong> How often do you eat snacks high in sugar? - ${escapeHtml(q6)}</p>
+        <p><strong>Question 7:</strong> Daily minutes of physical activity: - ${escapeHtml(q7)} minutes</p>
+        <p><strong>Question 8:</strong> Homework finish time on weekdays: - ${escapeHtml(q8)}</p>
+        <p><strong>Question 9:</strong> Wear protective gear during sports: - ${escapeHtml(q9)}</p>
+        <p><strong>Question 10:</strong> Discuss health topics with teachers or counselors: - ${escapeHtml(q10)}</p>
+      `;
+
+      // Build JSON payload
+      const payload = {
+        timestamp: new Date().toISOString(),
+        responses: {
+          q1, q2, q3, q4, q5, q6, q7, q8, q9, q10
+        }
+      };
+
+      // Trigger JSON download
+      const json = JSON.stringify(payload, null, 2);
+      const blob = new Blob([json], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      const now = new Date();
+      const pad = (n) => String(n).padStart(2, '0');
+      const ts = now.getFullYear() + pad(now.getMonth() + 1) + pad(now.getDate()) + '_' +
+                 pad(now.getHours()) + pad(now.getMinutes()) + pad(now.getSeconds());
+      a.href = url;
+      a.download = 'HealthyHabitsSurvey_' + ts + '.json';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      // Revoke URL after a short delay to ensure download starts
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+
+      // Show results
+      form.style.display = 'none';
+      resultsSection.classList.remove('hidden');
+      resultsSection.scrollIntoView({ behavior: 'smooth' });
+    });
+
+    restartBtn.addEventListener('click', function() {
+      // Reset UI to take survey again
+      form.reset();
+      resultsSection.classList.add('hidden');
+      resultsContent.innerHTML = '';
+      form.style.display = 'block';
+      form.scrollIntoView({ behavior: 'smooth' });
+    });
+
+    // Utility: escape HTML to prevent injection
+    function escapeHtml(str) {
+      if (str === null || typeof str === 'undefined') return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    }
+  </script>
+</body>
+</html>
